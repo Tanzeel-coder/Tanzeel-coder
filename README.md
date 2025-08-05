@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hey there, I'm Tanzeel!
 
-<!--
-**Tanzeel-coder/Tanzeel-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Electronics Engineer | VLSI & Embedded Systems Enthusiast  
+🚀 Passionate about building hardware + software projects  
+📚 Learning: Verilog, C, and Digital IC Design  
+🌱 Goal: Work at top semiconductor companies like NVIDIA & Intel  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+![Tanzeel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Tanzeel-coder&show_icons=true&theme=radical)
+
+## 🚀 Top Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanzeel-coder&layout=compact&theme=radical)
+
+---
+
+## 📂 Featured Projects
+- [🔋 Reverse Vending Machine](https://github.com/Tanzeel-coder/reverse-vending-machine)
+- [⚡ 4-bit ALU in Verilog](https://github.com/Tanzeel-coder/4bit-ALU)
+
+---
+
+📫 **Connect with me:**  
+[LinkedIn](https://www.linkedin.com/in/md-tanzeel) | [Email](mailto:tanzeelm262email@gmail.com)
+
